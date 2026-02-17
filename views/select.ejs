@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Courses & Books | Course Compare</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="dashboard-page">
+
+  <div class="dashboard-card">
+    <h2>Select Your Courses & Books</h2>
+
+    <form action="/submit-choices" method="POST" class="selection-form">
+
+      <!-- Courses Grid -->
+      <div class="selection-grid">
+        <div class="selection-card">
+          <img src="/images/computer_science.jpg" alt="Computer Science">
+          <label>
+            <input type="checkbox" name="courses[]" value="Computer Science">
+            Computer Science
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/mathematics.jpg" alt="Mathematics">
+          <label>
+            <input type="checkbox" name="courses[]" value="Mathematics">
+            Mathematics
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/physics.jpg" alt="Physics">
+          <label>
+            <input type="checkbox" name="courses[]" value="Physics">
+            Physics
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/chemistry.jpg" alt="Chemistry">
+          <label>
+            <input type="checkbox" name="courses[]" value="Chemistry">
+            Chemistry
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/biology.jpg" alt="Biology">
+          <label>
+            <input type="checkbox" name="courses[]" value="Biology">
+            Biology
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/DBMS.jpg" alt="DBMS">
+          <label>
+            <input type="checkbox" name="courses[]" value="DBMS">
+            DBMS
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/Java.jpg" alt="Java">
+          <label>
+            <input type="checkbox" name="courses[]" value="Java">
+            Java
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/AI.jpeg" alt="AI">
+          <label>
+            <input type="checkbox" name="courses[]" value="AI">
+            AI
+          </label>
+        </div>
+        <div class="selection-card">
+          <img src="/images/IOT.jpg" alt="IOT">
+          <label>
+            <input type="checkbox" name="courses[]" value="IOT">
+            IOT
+          </label>
+        </div>
+      </div>
+
+      
+
+      <button type="submit" class="dashboard-btn">Submit Choices</button>
+    </form>
+
+    <a href="/index.js" class="dashboard-link">Logout</a>
+  </div>
+
+</body>
+</html>

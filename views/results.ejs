@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparison Results | Course Compare</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="results-page">
+
+  <div class="card results-card">
+
+    <!-- Card Title -->
+    <div class="title-card">
+      <h1>Comparison Results</h1>
+      <p>Best platform for your selected course</p>
+    </div>
+
+    <!-- Comparison Table -->
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Udemy</th>
+          <th>Coursera</th>
+          <th>Unacademy</th>
+          <th>Skillshare</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <% if (items && items.length > 0) { %>
+          <% items.forEach(item => { %>
+            <tr>
+              <td><%= item.name %></td>
+              <td>₹<%= item.udemy %></td>
+              <td>₹<%= item.coursera %></td>
+              <td>₹<%= item.unacademy %></td>
+              <td>₹<%= item.skillshare %></td>
+            </tr>
+          <% }) %>
+        <% } else { %>
+          <tr>
+            <td colspan="5">No results found</td>
+          </tr>
+        <% } %>
+      </tbody>
+    </table>
+
+    <a href="/home">Back to Dashboard</a>
+
+  </div>
+
+</body>
+</html>

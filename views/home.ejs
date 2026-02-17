@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard | Course Compare</title>
+  <link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+
+
+  <div class="dashboard-card">
+    <h2>Welcome to Course Fee Comparison</h2>
+
+    <form action="/compare" method="POST">
+      <input type="text" name="itemName" placeholder="Course Name" required />
+      <input type="number" name="itemQty" placeholder="Duration (Months)" required />
+      <button type="submit">Compare Fees</button>
+    </form>
+
+    <a href="/">Logout</a>
+  </div>
+
+</body>
+
+</html>
